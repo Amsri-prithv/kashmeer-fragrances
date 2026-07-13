@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashmeer Fragrances | Premium Eco-Friendly Air Fresheners</title>
+  <meta name="description" content="Refresh, relax, and recharge with Kashmeer's premium, eco-friendly, non-alcoholic air fresheners. Free delivery all over Tamil Nadu. Customize your own blend.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo2.png') }}">
+</head>
+<body>
+  <!-- SECTION 1: FIXED TOP HEADER/BANNER -->
+  <div class="top-banner" id="topBanner">
+    <div class="top-banner-left">
+      <span>🚚</span> FREE DELIVERY ALL OVER TAMIL NADU
+      <span> | 💳 PREPAID ORDERS ONLY</span>
+    </div>
+    <div class="top-banner-right">
+      ORDER NOW: <a href="tel:+918525965507">+91 8525965507</a>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER & NAVBAR -->
+  <header class="header-main">
+    <div class="container header-container">
+      <a href="#hero" class="logo-wrapper" id="logoLink">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Kashmeer Fragrance Logo">
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="active" id="navHome">Home</a>
+        <a href="#about" id="navAbout">Who We Are</a>
+        <a href="#benefits" id="navBenefits">Benefits</a>
+        <a href="#range" id="navRange">Our Range</a>
+        <a href="#customize" id="navCustomize">Flavor Lab</a>
+        <a href="#contact" id="navContact">Contact</a>
+      </nav>
+
+      <a href="https://wa.me/918525965507?text=Hello%20Kashmeer%20Fragrances!%20I%20would%20like%20to%20know%20more%20about%20your%20products." 
+         target="_blank" class="nav-cta" id="headerCtaBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.982L2 22l5.233-1.371a9.994 9.994 0 0 0 4.779 1.21h.005c5.505 0 9.99-4.478 9.99-9.985a9.984 9.984 0 0 0-9.995-9.854zM11.5 16.5c-.8.8-1.7 1-2.5.6-1.5-.8-3.1-2.3-3.9-3.9-.4-.8-.2-1.7.6-2.5.3-.3.6-.5.7-.8.2-.3.1-.6-.1-.8-.2-.3-.8-1.9-1.1-2.6-.3-.7-.6-.6-.9-.6H4c-.4 0-.8.2-1.1.6C2.4 7 1.8 8.4 2.1 9.8c.4 1.8 1.4 3.7 3 5.3s3.5 2.6 5.3 3c1.4.4 2.8-.2 3.3-.8.4-.3.6-.7.6-1.1v-.4c0-.3-.1-.6-.6-.9-.7-.3-2.3-1.1-2.6-1.1-.3 0-.6.1-.8.2-.3.2-.5.5-.8.7-.2.2-.5.3-.8.1z"/></svg>
+        Order via WhatsApp
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SECTION 2: HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content-left reveal">
+        <div class="hero-tagline-container">
+          <span class="hero-badge eco">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22L7.38 18C12.14 18.5 17.64 16.4 21 13C21 7 17 8 17 8M16 1C12 1 9 4 9 4S13.5 5 15.5 8.5C15.5 8.5 18 6.5 18 4.5S17.5 1 16 1M6 6C3 6 1 9 1 9S5 9.5 6.5 12C6.5 12 8.5 10.5 8.5 9S7.5 6 6 6Z"/></svg>
+            Eco-Friendly
+          </span>
+          <span class="hero-badge delivery">
+            🚚 Free Delivery in TN
+          </span>
+        </div>
+        <h1>
+          <span>Refresh</span>
+          <span>Relax</span>
+          <span class="eco-gradient">Recharge</span>
+        </h1>
+        <p class="hero-description">
+          Nothing is more memorable than a smell. Smell is the first thing that people notice when they enter a place. Make it unforgettable.
+        </p>
+        <div class="hero-actions">
+          <a href="#range" class="btn-primary" id="heroExploreBtn">
+            Explore Flavours
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+         
+        </div>
+      </div>
+      
+      <div class="hero-image-container reveal">
+        <div class="hero-image-bg"></div>
+        <img src="{{ url_for('static', filename='images/hero-bottles.png') }}" alt="Kashmeer Fragrance Bottles" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ABOUT US ("Who We Are") -->
+  <section class="about section-padding" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <h3 class="about-graphics-title">Available Sizes</h3>
+        <div class="about-size-row">
+          
+          
+
+          <div class="size-graphic-card">
+            <div class="size-icon-container">
+              <!-- Silhouette of medium bottle -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="50" height="110" viewBox="0 0 100 220">
+                <rect x="30" y="10" width="40" height="40" rx="8" />
+                <rect x="40" y="50" width="20" height="25" />
+                <rect x="15" y="75" width="70" height="135" rx="20" />
+              </svg>
+            </div>
+            <span class="size-volume">500ml</span>
+            <span class="size-label">Trigger Spray</span>
+          </div>
+
+          <div class="size-graphic-card">
+            <div class="size-icon-container">
+              <!-- Silhouette of Canister -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="65" height="110" viewBox="0 0 100 180">
+                <rect x="38" y="5" width="24" height="20" rx="2" />
+                <rect x="25" y="25" width="50" height="15" />
+                <rect x="10" y="40" width="80" height="135" rx="10" />
+                <rect x="10" y="60" width="80" height="10" fill="#fff" opacity="0.3"/>
+              </svg>
+            </div>
+            <span class="size-volume">5 Liters</span>
+            <span class="size-label">Economy Can</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="about-content-right reveal">
+        <h2>Who We Are</h2>
+        <p class="about-desc-large">
+          Crafting premium, nature-infused air fresheners inspired by the fresh, pristine atmosphere of the Kashmir mountains.
+        </p>
+        <p class="about-desc-body">
+          At Kashmeer Fragrances, we believe that your breathing environment directly influences your state of mind. That is why we formulate our premium fresheners completely free of toxic chemicals, alcohol, and harmful gases. Inspired by paradise, crafted for luxury, and committed to absolute purity.
+        </p>
+        <div class="about-highlights">
+          <div class="about-highlight-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            100% Non-Toxic
+          </div>
+          <div class="about-highlight-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            Zero Gas Formula
+          </div>
+          <div class="about-highlight-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            Zero Stains Guaranteed
+          </div>
+          <div class="about-highlight-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            Handcrafted Flavours
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: PRODUCT BENEFITS ("Why Choose Kashmeer") -->
+  <section class="benefits section-padding" id="benefits">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <h2>Why Choose Kashmeer</h2>
+        <p>We combine sensory luxury with rigorous safety standards to offer you an air freshener that is healthier for your home and the environment.</p>
+      </div>
+
+      <div class="benefits-grid">
+        
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Leaf outline for Non-Alcoholic -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L7.38,18C12.14,18.5 17.64,16.4 21,13C21,7 17,8 17,8Z"/></svg>
+          </div>
+          <h3>Non-Alcoholic</h3>
+          <p>Pure water-based fragrance compound, free of drying alcohol. Safe for continuous inhalation.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Shield check for No Harmful chemicals -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.58L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+          </div>
+          <h3>No Harmful Chemicals</h3>
+          <p>Strictly zero benzene, formaldehyde, or heavy synthetic additives. Breathable purity.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Globe for Ozone Friendly -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4Z"/></svg>
+          </div>
+          <h3>Ozone Friendly</h3>
+          <p>Zero chlorofluorocarbons (CFCs). Completely eco-friendly and atmospheric safe.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Flame with slash/shield for Fire resistance / No Gas -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm1 14h-2v-6h2v6zm0-8h-2v-2h2v2z"/></svg>
+          </div>
+          <h3>Fire Resistant</h3>
+          <p>Non-flammable liquid formulation that guarantees maximum safety even around electrical points.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Crossed gas cylinder concept / No Gas & No Fire -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2c-.07,0-.13,0-.2,0L9,3.8V7H5v13a2,2 0 0,0 2,2h10a2,2 0 0,0 2-2V7H15V3.8L12.2,2C12.13,2 12.07,2 12,2M11,5.2L12,4.6l1,0.6V7H11V5.2M7,9h10v11H7V9Z"/></svg>
+          </div>
+          <h3>No Gas & No Fire</h3>
+          <p>We use zero propellant gases. What you spray is 100% pure premium active fragrance oil.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Sparkles/Clean wall for No stains -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,6.5L17.75,9.25L15,10.5L17.75,11.75L19,14.5L20.25,11.75L23,10.5L20.25,9.25L19,6.5M9,7L7.5,10.5L4,12L7.5,13.5L9,17L10.5,13.5L14,12L10.5,10.5L9,7M19,17L18.25,18.75L16.5,19.5L18.25,20.25L19,22L19.75,20.25L21.5,19.5L19.75,18.75L19,17Z"/></svg>
+          </div>
+          <h3>No Stains</h3>
+          <p>Will not leave oily spots, moisture circles, or stains on your luxury walls, curtains, or clothing.</p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrapper">
+            <!-- Flask for Custom Flavours -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,3H5V5H7V15L3,19V21H21V19L17,15V5H19V3M9,5H15V7H9V5M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z"/></svg>
+          </div>
+          <h3>Custom Flavours</h3>
+          <p>Choose your base scent notes and build a bespoke fragrance personalized for your mood.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: PRODUCT CATEGORIES & FLAVOURS -->
+  <section class="range section-padding" id="range">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <h2>Our Range</h2>
+        <p>Explore our premium collections crafted for room, bathroom, and automobile spaces.</p>
+      </div>
+
+      <div class="range-grid">
+        
+        <!-- CARD A: ROOM AIR FRESHENER -->
+        <div class="product-card reveal">
+          <div class="product-image-container">
+            <img src="{{ url_for('static', filename='images/room-freshener.png') }}" alt="Kashmeer Room Air Freshener">
+          </div>
+          <div class="product-content">
+            <span class="product-badge">Room Air Freshener</span>
+            <h3>Room Air Freshener</h3>
+            <p class="product-usage">
+              Perfect for living rooms, bedrooms, offices, and conference halls. Provides hours of natural freshness without staining fabrics or walls.
+            </p>
+            <h4 class="product-flavours-heading">Flavours Available</h4>
+            <div class="flavour-tags">
+              <span class="flavour-tag">Dancing Lavender</span>
+              <span class="flavour-tag">Flying Flowers</span>
+              <span class="flavour-tag">King Blossom</span>
+              <span class="flavour-tag">Garden Cheers</span>
+              <span class="flavour-tag">Magic Strawberry</span>
+              <span class="flavour-tag">Natural Lime</span>
+              <span class="flavour-tag">Queen Blossom</span>
+              <span class="flavour-tag">Romantic Flower</span>
+              <span class="flavour-tag">Red apple and Vanilla Cool</span>
+            </div>
+            <div class="product-sizes-info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9,22A1,1 0 0,1 8,21V18H4A2,2 0 0,1 2,16V4C2,2.89 2.9,2 4,2H20A2,2 0 0,1 22,4V16A2,2 0 0,1 20,18H16V21A1,1 0 0,1 15,22H9M10,18V20H14V18H10M4,4V16H20V4H4Z"/></svg>
+              Available in 500ml, and 5L Cans
+            </div>
+            <button class="product-buy-btn" data-product="Room Air Freshener">
+              Order via WhatsApp
+            </button>
+            
+          </div>
+        </div>
+
+        <!-- CARD B: BATHROOM AIR FRESHENER -->
+        <div class="product-card reveal">
+          <div class="product-image-container">
+            <img src="{{ url_for('static', filename='images/bathroom-freshener.png') }}" alt="Kashmeer Bathroom Air Freshener">
+          </div>
+          <div class="product-content">
+            <span class="product-badge">Bathroom Air Freshener</span>
+            <h3>Bathroom Air Freshener</h3>
+            <p class="product-usage">
+              Formulated to eliminate tough bathroom odors instantly while leaving a sanitizing, natural fresh layer. Heavy-duty moisture resistance.
+            </p>
+            <h4 class="product-flavours-heading">Flavours Available</h4>
+            <div class="flavour-tags">
+              <span class="flavour-tag">Green Apple</span>
+              <span class="flavour-tag">Kashmir Lavender</span>
+              <span class="flavour-tag">Fresh orange</span>
+              <span class="flavour-tag">Lemon Grass</span>
+              <span class="flavour-tag">Lemon Tree</span>
+              <span class="flavour-tag">Red Strawberry</span>
+              <span class="flavour-tag">Ocean Fresh</span>
+            </div>
+            <div class="product-sizes-info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9,22A1,1 0 0,1 8,21V18H4A2,2 0 0,1 2,16V4C2,2.89 2.9,2 4,2H20A2,2 0 0,1 22,4V16A2,2 0 0,1 20,18H16V21A1,1 0 0,1 15,22H9M10,18V20H14V18H10M4,4V16H20V4H4Z"/></svg>
+              Available in 500ml, and 5L Cans
+            </div>
+            <button class="product-buy-btn" data-product="Bathroom Air Freshener">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD C: CAR AIR FRESHENER -->
+        <div class="product-card reveal">
+          <div class="product-image-container">
+    <img src="{{ url_for('static', filename='images/car-diffuser.png') }}"
+         alt="Car Air Freshener"
+         class="product-image">
+
+          
+          </div>
+          <div class="product-content">
+            <span class="product-badge">Car Air Freshener</span>
+            <h3>Car Air Freshener</h3>
+            <p class="product-usage">
+              Designed to hang from rearview mirrors or clip onto vents. Auto-diffuses a constant, mild breeze of refreshing eco-friendly fragrance.
+            </p>
+            <h4 class="product-flavours-heading">Flavours Available</h4>
+            <div class="flavour-tags">
+              <span class="flavour-tag">Citrus Lemon</span>
+              <span class="flavour-tag">Cool Lavender</span>
+              <span class="flavour-tag">Happy Journey</span>
+              <span class="flavour-tag">Lemon Tree</span>
+              <span class="flavour-tag">Morning Rose</span>
+              <span class="flavour-tag">Moving Breeze</span>
+              <span class="flavour-tag">Orange Blossom</span>
+              <span class="flavour-tag">Passion Flower</span>
+            </div>
+            <div class="product-sizes-info">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9,22A1,1 0 0,1 8,21V18H4A2,2 0 0,1 2,16V4C2,2.89 2.9,2 4,2H20A2,2 0 0,1 22,4V16A2,2 0 0,1 20,18H16V21A1,1 0 0,1 15,22H9M10,18V20H14V18H10M4,4V16H20V4H4Z"/></svg>
+              Available in 500ml, and 5L Cans
+            </div>
+            <button class="product-buy-btn" data-product="Car Air Freshener">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: CUSTOM FLAVOR LAB -->
+  <section class="customize section-padding" id="customize">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <h2>Custom Flavor Lab</h2>
+        <p>Become the creator. Mix base notes, select your size, personalize the label, and customize the intensity to craft your paradise scent.</p>
+      </div>
+
+      <div class="customize-grid">
+        
+        <!-- Controls Panel -->
+        <div class="customize-form-panel reveal">
+          
+          <!-- Step 1: Base -->
+          <div class="customize-step" data-step="type">
+            <h3 class="customize-step-title">
+              <span class="customize-step-num">1</span>
+              Choose Base Type
+            </h3>
+            <div class="customize-options-grid">
+              <div class="customize-option-card" data-val="Room Air Freshener">
+               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+               <path d="M18 8H17V5C17 3.9 16.1 3 15 3H9C7.9 3 7 3.9 7 5V8H6C4.9 8 4 8.9 4 10V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V10C20 8.9 19.1 8 18 8M9 5H15V8H9V5Z"/>
+               </svg>
+               <span>Room Air Freshener</span>
+               </div>
+              <div class="customize-option-card" data-val="Bathroom Air Freshener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z"/></svg>
+                <span>Bathroom Air Freshener</span>
+              </div>
+              <div class="customize-option-card" data-val="Car Air Freshener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.92 11L18.06 8.5C17.78 7.67 17 7 16.07 7H7.93C7 7 6.22 7.67 5.94 8.5L5.08 11C4.44 11 4 11.53 4 12.18V18.18C4 18.73 4.45 19.18 5 19.18H6C6.55 19.18 7 18.73 7 18.18V17.18H17V18.18C17 18.73 17.45 19.18 18 19.18H19C19.55 19.18 20 18.73 20 18.18V12.18C20 11.53 19.56 11 18.92 11M6.5 15C5.67 15 5 14.33 5 13.5S5.67 12 6.5 12 8 12.67 8 13.5 7.33 15 6.5 15M17.5 15C16.67 15 16 14.33 16 13.5S16.67 12 17.5 12 19 12.67 19 13.5 18.33 15 17.5 15M7.05 9L7.56 7.5H16.44L16.95 9H7.05Z"/></svg>
+                <span>Car Air Freshener</span>
+              </div>
+              </div>
+          </div>
+          
+          
+          <!-- Step 2: Size -->
+          <div class="customize-step" data-step="size">
+            <h3 class="customize-step-title">
+              <span class="customize-step-num">2</span>
+              Select Size
+            </h3>
+             <div class="customize-options-grid">
+              <div class="customize-option-card" data-val="500ml">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M19,3H5V5H7V15L3,19V21H21V19L17,15V5H19V3M9,5H15V7H9V5M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z"/></svg>
+                <span>500ml Trigger</span>
+              </div>
+              <div class="customize-option-card" data-val="5 Liters">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M19,3H5V5H7V15L3,19V21H21V19L17,15V5H19V3M9,5H15V7H9V5M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z"/></svg>
+                <span>5L Can</span>
+              </div>
+            </div>
+          </div>
+          <!-- Step 3: Flavours Available -->
+          <div class="customize-step">
+            <h3 class="customize-step-title">
+              <span class="customize-step-num">3</span>
+              Flavours Available
+            </h3>
+            <div class="customize-input-wrapper">
+              <select id="customFlavourSelect" class="customize-input-field">
+                <option value="">-- Select Flavour --</option>
+                <option value="Dancing Lavender" selected>Dancing Lavender</option>
+                <option value="Flying Flowers">Flying Flowers</option>
+                <option value="King Blossom">King Blossom</option>
+                <option value="Garden Cheers">Garden Cheers</option>
+                <option value="Magic Strawberry">Magic Strawberry</option>
+                <option value="Natural Lime">Natural Lime</option>
+                <option value="Queen Blossom">Queen Blossom</option>
+                <option value="Romantic Flower">Romantic Flower</option>
+                <option value="Red Apple and Vanilla Cool">Red Apple and Vanilla Cool</option>
+                <option value="Green Apple">Green Apple</option>
+                <option value="Kashmir Lavender">Kashmir Lavender</option>
+                <option value="Fresh Orange">Fresh Orange</option>
+                <option value="Lemon Grass">Lemon Grass</option>
+                <option value="Lemon Tree">Lemon Tree</option>
+                <option value="Red Strawberry">Red Strawberry</option>
+                <option value="Ocean Fresh">Ocean Fresh</option>
+                <option value="Citrus Lemon">Citrus Lemon</option>
+                <option value="Cool Lavender">Cool Lavender</option>
+                <option value="Happy Journey">Happy Journey</option>
+                <option value="Morning Rose">Morning Rose</option>
+                <option value="Moving Breeze">Moving Breeze</option>
+                <option value="Orange Blossom">Orange Blossom</option>
+               <option value="Passion Flower">Passion Flower</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Step 4: Custom Label Name -->
+          <div class="customize-step">
+            <h3 class="customize-step-title">
+              <span class="customize-step-num">4</span>
+              Customised Flavour
+            </h3>
+            <div class="customize-input-wrapper">
+              <input type="text" id="customLabelName" class="customize-input-field" placeholder="E.g., Sweet Paradise" >
+            </div>
+          </div>
+
+          <!-- Step 5: Intensity -->
+          <div class="customize-step">
+            <h3 class="customize-step-title">
+              <span class="customize-step-num">5</span>
+              Fragrance Intensity
+            </h3>
+            <div class="intensity-container">
+              <div class="intensity-bar" data-val="Eco"></div>
+              <div class="intensity-bar active" data-val="Standard"></div>
+              <div class="intensity-bar" data-val="Premium"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Preview & Checkout Panel -->
+<div class="customize-checkout-panel reveal">
+
+    <div class="summary-product-image">
+        <img id="summaryProductImage"
+             src="{{ url_for('static', filename='images/room-freshener.png') }}"
+             alt="Selected Product">
+    </div>
+
+    <div class="customize-summary-card">
+            <h4 class="summary-heading">Bespoke Recipe Summary</h4>
+            <div class="summary-details">
+              <div>Base Type: <span id="summaryType">Room Air Freshener</span></div>
+              <div>Size Selection: <span id="summarySize">500 ml</span></div>
+              <div id="summaryFlavourRow">Flavour Selected: <span id="summaryNotes">Dancing Lemon</span></div>
+              <div id="summaryCustomRow" style="display:none;">Customised Flavour: <span id="summaryLabel"></span></div>
+              <div>Intensity: <span id="summaryIntensity">Standard</span></div>
+            </div>
+          </div>
+
+          <button class="customize-submit-btn" id="customSubmitBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.982L2 22l5.233-1.371a9.994 9.994 0 0 0 4.779 1.21h.005c5.505 0 9.99-4.478 9.99-9.985a9.984 9.984 0 0 0-9.995-9.854zM11.5 16.5c-.8.8-1.7 1-2.5.6-1.5-.8-3.1-2.3-3.9-3.9-.4-.8-.2-1.7.6-2.5.3-.3.6-.5.7-.8.2-.3.1-.6-.1-.8-.2-.3-.8-1.9-1.1-2.6-.3-.7-.6-.6-.9-.6H4c-.4 0-.8.2-1.1.6C2.4 7 1.8 8.4 2.1 9.8c.4 1.8 1.4 3.7 3 5.3s3.5 2.6 5.3 3c1.4.4 2.8-.2 3.3-.8.4-.3.6-.7.6-1.1v-.4c0-.3-.1-.6-.6-.9-.7-.3-2.3-1.1-2.6-1.1-.3 0-.6.1-.8.2-.3.2-.5.5-.8.7-.2.2-.5.3-.8.1z"/></svg>
+            Order Custom Blend via WhatsApp
+            <p style="margin-top:10px; color:rgb(251, 255, 250); font-weight:600;">
+✅ Prepaid Orders Only
+</p>
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: CONTACT & ORDERING FOOTER -->
+  <footer class="contact-footer" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+      
+        
+        <!-- Info Panel -->
+        
+        <div class="contact-info-panel reveal">
+          
+          <h2>Get in Touch</h2>
+          <p class="contact-slogan">"Feel it in every movements..."</p>
+          
+          <div class="contact-phone-box">
+            <div class="contact-phone-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            </div>
+            <div class="contact-phone-text">
+                <p><b><h3 style="color: rgb(21,69, 76);">Prithive,<br>Area Sales Manager,</h3></b></p>
+                  <a href="https://wa.me/918525965507?text=Hello!" target="_blank">
+                    +91 8525965507
+                  </a>
+                
+            </div>
+          </div>
+
+          <div class="contact-address-box">
+            <div class="contact-address-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z"/></svg>
+            </div>
+            <div class="contact-address-text">
+              <h4>Headquarters</h4>
+              <p>Kashmeer Fragrances Office,<br>Dindigul Region,<br>Tamil Nadu, India</p>
+              <p><strong>Payment Mode:</strong> Prepaid Orders Only</p>
+            </div>
+          </div>
+        </div>
+      
+      <div class="contact-image-panel reveal">
+    <img src="{{ url_for('static', filename='images/final _imagr.png') }}"
+         alt="Kashmeer Fragrances"
+         class="contact-side-image">
+    </div>
+</div>
+
+    
+
+    
+</div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-feature-bar">
+    <div class="feature-item">
+        🌿 <span><strong>ECO-FRIENDLY</strong><br>Non-Toxic</span>
+    </div>
+
+    <div class="feature-item">
+        🧪 <span><strong>NON-ALCOHOLIC</strong><br>Safe for Family</span>
+    </div>
+
+    <div class="feature-item">
+        💧 <span><strong>PREMIUM FRAGRANCE</strong><br>Long-Lasting</span>
+    </div>
+
+    <div class="feature-item">
+        🚚 <span><strong>FREE DELIVERY</strong><br>All Over Tamil Nadu</span>
+    </div>
+</div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
